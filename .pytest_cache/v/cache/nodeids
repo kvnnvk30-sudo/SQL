@@ -1,0 +1,14 @@
+[
+  "test_products.py::test_api_product[api_response0]",
+  "test_products.py::test_avg_price",
+  "test_products.py::test_avg_price_by_category",
+  "test_products.py::test_avg_price_by_stock",
+  "test_products.py::test_avg_price_by_stock[db_model0]",
+  "test_products.py::test_db_product[db_response0]",
+  "test_products.py::test_max_price_out_of_stock",
+  "test_products.py::test_max_price_out_of_stock[db_model0]",
+  "test_products.py::test_min_and_max_price",
+  "test_products.py::test_products_above_avg_price",
+  "test_products.py::test_products_above_avg_price[db_model0]",
+  "test_products.py::test_stock_counts"
+]

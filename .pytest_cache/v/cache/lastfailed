@@ -1,0 +1,4 @@
+{
+  "test_products.py::test_db_product[db_response0]": true,
+  "test_products.py::test_api_product[api_response0]": true
+}
