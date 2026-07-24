@@ -13,7 +13,6 @@ from models import Product, StockAvgPrice, OutOfStockMax
     indirect=True
 )
 def test_products_above_avg_price(db_model):
-    # Код внутри теста ДОЛЖЕН иметь отступ (4 пробела)
     assert len(db_model) > 0
     for product in db_model:
         assert product.price > 0 
